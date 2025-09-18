@@ -1,0 +1,24 @@
+.tabs{
+  display:flex; gap:12px; flex-wrap:wrap; border-bottom:1px solid #e8eef6; padding-bottom:10px;
+}
+.tab{
+  background:#f4f8fd; border:1px solid #dfeafb; padding:10px 14px; border-radius:10px; font-weight:700; cursor:pointer;
+}
+.tab.active{background:linear-gradient(268deg, var(--brand-mid), #4f89c0); color:#fff; border-color:transparent}
+.gallery-grid{
+  display:grid; gap:18px; margin-top:24px;
+  grid-template-columns: repeat(4, 1fr);
+}
+.g-card{
+  background:#fff; border-radius:14px; overflow:hidden; box-shadow:var(--shadow);
+  transition:transform .2s ease;
+}
+.g-card img{height:180px; width:100%; object-fit:cover}
+.g-card p{text-align:center; font-weight:700; padding:12px}
+.g-card:hover{transform:translateY(-4px)}
+@media (max-width: 980px){
+  .gallery-grid{grid-template-columns: repeat(2,1fr)}
+}
+@media (max-width: 520px){
+  .gallery-grid{grid-template-columns: 1fr}
+}

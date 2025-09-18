@@ -1,0 +1,16 @@
+.hotels .hotel-list{display:grid; gap:28px}
+.hotel-row{
+  display:grid; grid-template-columns:1.1fr 1fr 1.1fr 1fr; gap:22px; align-items:center;
+}
+.hotel-row.reverse{grid-template-columns:1.1fr 1fr}
+.media img{width:100%; height:240px; object-fit:cover; border-radius:var(--radius); box-shadow:var(--shadow)}
+.content{padding:10px}
+.content h3{margin:0 0 10px}
+.content p{color:var(--muted)}
+.content.right{text-align:center}
+
+@media (max-width: 980px){
+  .hotel-row{grid-template-columns:1fr; text-align:left}
+  .hotel-row.reverse{grid-template-columns:1fr}
+  .content.right{text-align:left}
+}
